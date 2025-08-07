@@ -1,0 +1,19 @@
+{
+  "name": "nodefaturas_2025b",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/P-dot22/nodefaturas_2025B.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/P-dot22/nodefaturas_2025B/issues"
+  },
+  "homepage": "https://github.com/P-dot22/nodefaturas_2025B#readme"
+}
